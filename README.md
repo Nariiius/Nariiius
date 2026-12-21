@@ -49,10 +49,7 @@
 
 <p align="center">
   <strong>Currently working on <a href="https://cuetide.netlify.app" target="_blank" rel="noreferrer">Cuetide</a></strong> — a paid, thoughtful companion for Apple Music on macOS with living waveforms and effortless controls. 48-hour trial and a 14-day refund; checkout is coming soon.<br /><br />
-  <a href="https://cuetide.netlify.app" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Website-cuetide.netlify.app-0891b2?style=for-the-badge&labelColor=1c1917" alt="Cuetide Website" align="middle" /></a>
-  <a href="https://github.com/Nariiius/cuetide-releases" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/App_Releases-cuetide--releases-0891b2?style=for-the-badge&logo=github&labelColor=1c1917" alt="Cuetide App Releases" align="middle" /></a>
 </p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nariiius/nariiius/output/github-snake-dark.svg" />
